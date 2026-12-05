@@ -1,0 +1,38 @@
+[
+    {
+        "goal": "Create an AI marketing strategy",
+        "plan": [
+            "Identify target audience",
+            "Research competitors",
+            "Prepare marketing strategy"
+        ],
+        "status": "COMPLETED",
+        "created_at": "2026-12-05T06:14:02.035272+00:00"
+    },
+    {
+        "goal": "calculate the buisness revenue",
+        "plan": [
+            "Understand the user objective",
+            "Identify required resources",
+            "Break the task into smaller steps",
+            "Evaluate permissions",
+            "Prepare the result",
+            "Review task completion"
+        ],
+        "status": "COMPLETED",
+        "created_at": "2026-12-05T06:28:39.646376+00:00"
+    },
+    {
+        "goal": "calcuate numbers",
+        "plan": [
+            "Understand the user objective",
+            "Identify required resources",
+            "Break the task into smaller steps",
+            "Evaluate permissions",
+            "Prepare the result",
+            "Review task completion"
+        ],
+        "status": "BLOCKED",
+        "created_at": "2026-12-05T06:34:20.950501+00:00"
+    }
+]
